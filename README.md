@@ -24,7 +24,7 @@ createdb shopdb && python db/build_synthetic.py --dsn "host=localhost dbname=sho
 Edit the DSNs in `t2s/config.py` (or set `T2S_DSN_NORTHWIND` / `T2S_DSN_SHOPDB`) if your server differs.
 Built and tested on PostgreSQL 16, Python 3.13, sqlglot 30.25, psycopg 3.3, anthropic 2.3.
 
-## 2. Check before spending anything
+## 2. Check before
 
 ```bash
 python -m pytest -q tests          # 14 offline tests: validator, retry, read-only execution, scoring

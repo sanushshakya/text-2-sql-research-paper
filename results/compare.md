@@ -70,6 +70,6 @@
 
 ## Questions that no model or configuration answered correctly: 13
 
-These are the first to check for a flawed question or gold query (results/gold_audit.csv). If a gold query is wrong, fix it openly, say so in the dissertation and re-score with rescore.py; do not drop questions quietly.
+These are the first to check for a flawed question or gold query (results/gold_audit.csv). If a gold query is wrong, fix it openly and re-score with rescore.py; do not drop questions quietly.
 
 NW-C01, NW-C05, NW-C08, NW-C09, NW-C11, NW-C15, NW-M03, NW-M11, SH-C03, SH-C05, SH-C06, SH-C09, SH-C13
